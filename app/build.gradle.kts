@@ -1,9 +1,10 @@
+// CareerPulse/app/build.gradle.kts
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    id("com.google.gms.google-services")
+    id("kotlin-kapt")  // Use this instead of kotlin("kapt")
     id("com.google.dagger.hilt.android")
-    kotlin("kapt")
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -105,6 +106,7 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
 
+// Add this at the end of the file
 kapt {
     correctErrorTypes = true
 }
