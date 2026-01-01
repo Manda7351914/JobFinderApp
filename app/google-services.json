@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878138764538",
+    "project_id": "careerpulse-42ea8",
+    "storage_bucket": "careerpulse-42ea8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878138764538:android:2d15a94f8deb4e8cd92d43",
+        "android_client_info": {
+          "package_name": "com.abc.careerpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoNznN5E6_7AAiUsHSQD6yz6kHxE0Y_qc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
